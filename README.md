@@ -18,6 +18,7 @@ A modern web-based Asset Management System built to help individuals and organiz
 - 📱 Responsive Design
 - 🔒 Secure Authentication
 - ⚡ Fast & User-Friendly Interface
+  
 
 ---
 ## 📸 Screenshots
